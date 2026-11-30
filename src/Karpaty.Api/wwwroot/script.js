@@ -471,7 +471,7 @@ function setupRandomPlace() {
             const response = await fetch('/api/places/random');
 
             if (response.status === 404) {
-                alert('Місць поки немає — нічого обирати 🙁');
+                alert('У базі ще немає місць');
                 return;
             }
             if (!response.ok) throw new Error('Помилка отримання випадкового місця');

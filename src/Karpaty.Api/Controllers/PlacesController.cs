@@ -135,7 +135,7 @@ public class PlacesController : ControllerBase
         var place = await _placeService.GetRandomPlaceAsync();
         if (place is null)
         {
-            return NotFound(new { status = 404, error = "Місць поки немає" });
+            return NotFound(new { status = 404, error = "У базі ще немає місць" });
         }
 
         return Ok(place);
